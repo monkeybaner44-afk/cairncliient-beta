@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "cairn.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["CameraMixin", "EntityMixin", "KeyboardInputMixin", "EntityRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

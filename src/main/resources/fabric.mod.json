@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "cairn",
+  "version": "${version}",
+  "name": "Cairn",
+  "description": "Base-hunting utility client for Fabric.",
+  "authors": ["you"],
+  "license": "MIT",
+  "icon": "assets/cairn/logo.png",
+  "environment": "client",
+  "entrypoints": { "client": ["cairn.Cairn"] },
+  "mixins": ["cairn.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
